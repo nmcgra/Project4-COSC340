@@ -22,7 +22,6 @@ Eight four-byte integers represent simulated memory blocks, not actual heap allo
 See test_results.txt for captured outputs and exit statuses from both implementations.
 
 ## Group Members and Division of Work
-
-- **Marquise Grant:** Project report and technical documentation.
-- **Nick McGranahan:** [Actual contributions]
-- **Ayden Gernatt:** [Actual contributions]
+- **Marquise Grant – Technical Documentation:** Created the project report, documented the program design, memory representation, implementation, and testing results.
+- **Nick McGranahan – Software Development:** Developed the C and x86-64 Assembly implementations of the Fixed-Block Memory Allocator Simulator.
+- **Ayden Gernatt – Testing and Debugging:** Identified and debugged program errors and helped verify program functionality.
