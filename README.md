@@ -21,5 +21,8 @@ Eight four-byte integers represent simulated memory blocks, not actual heap allo
 ## Tests
 See test_results.txt for captured outputs and exit statuses from both implementations.
 
-## Group members and division of work
-To be completed by the group using actual contributions.
+## Group Members and Division of Work
+
+- **Marquise Grant:** Project report and technical documentation.
+- **Nick McGranahan:** [Actual contributions]
+- **Ayden Gernatt:** [Actual contributions]
